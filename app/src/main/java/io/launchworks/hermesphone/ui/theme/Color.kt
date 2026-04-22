@@ -1,0 +1,36 @@
+package io.launchworks.hermesphone.ui.theme
+
+import androidx.compose.ui.graphics.Color
+
+// Cassette-futurism palette
+val HermesBackground = Color(0xFFF0EAD6)
+val HermesSurface = Color(0xFFF0EAD6)
+val HermesOnBackground = Color(0xFF3A2618)
+val HermesOnSurface = Color(0xFF3A2618)
+val HermesPrimary = Color(0xFF3A2618)
+val HermesSecondary = Color(0xFF00B8A9)
+val HermesTertiary = Color(0xFFFF9500)
+val HermesError = Color(0xFFFF5F5F)
+val HermesOutline = Color(0xFF000000)
+val HermesStatusBar = Color(0xFFFFFFFF)
+
+// Extended accents (for LED states, indicators)
+val HermesOnPrimary = Color(0xFFF0EAD6)
+val HermesOnSecondary = Color(0xFF3A2618)
+val HermesOnTertiary = Color(0xFF3A2618)
+val HermesOnError = Color(0xFFFFFFFF)
+val HermesPrimaryContainer = Color(0xFF3A2618)
+val HermesOnPrimaryContainer = Color(0xFFF0EAD6)
+val HermesSecondaryContainer = Color(0xFF00B8A9)
+val HermesOnSecondaryContainer = Color(0xFF3A2618)
+val HermesTertiaryContainer = Color(0xFFFF9500)
+val HermesOnTertiaryContainer = Color(0xFF3A2618)
+val HermesErrorContainer = Color(0xFFFF5F5F)
+val HermesOnErrorContainer = Color(0xFFFFFFFF)
+val HermesSurfaceVariant = Color(0xFFE5DFCB)
+val HermesOnSurfaceVariant = Color(0xFF3A2618)
+val HermesInverseSurface = Color(0xFF3A2618)
+val HermesInverseOnSurface = Color(0xFFF0EAD6)
+val HermesInversePrimary = Color(0xFFF0EAD6)
+val HermesSurfaceTint = Color(0xFF3A2618)
+val HermesScrim = Color(0xFF000000)
