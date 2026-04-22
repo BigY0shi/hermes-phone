@@ -1,0 +1,3 @@
+<resources>
+    <style name="Theme.HermesPhone" parent="android:Theme.Material.Light.NoActionBar" />
+</resources>
