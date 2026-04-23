@@ -18,12 +18,13 @@ import androidx.compose.ui.draw.alpha
 import androidx.compose.ui.draw.scale
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.unit.dp
+import io.launchworks.hermesphone.ui.theme.CassetteColors
 
 sealed class LedState(val color: Color) {
-    data object Online : LedState(Color(0xFF00B8A9))
-    data object Active : LedState(Color(0xFFFF9500))
-    data object Error : LedState(Color(0xFFFF5F5F))
-    data object Off : LedState(Color(0xFF888888))
+    data object Online : LedState(CassetteColors.Teal)
+    data object Active : LedState(CassetteColors.Amber)
+    data object Error : LedState(CassetteColors.Signal)
+    data object Off : LedState(CassetteColors.Slate)
 }
 
 enum class LedMode {
